@@ -1,0 +1,17 @@
+# Compiled files
+*.o
+*.out
+main
+interrupt_logger
+
+# Build artifacts
+*.exe
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
